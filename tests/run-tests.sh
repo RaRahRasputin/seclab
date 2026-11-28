@@ -19,7 +19,7 @@ cd "$(dirname "$0")/.."
 
 PROFILE="$(cat state/profile 2>/dev/null || echo hardened)"
 STAMP="$(date +%Y%m%d-%H%M%S)"
-GRAFANA_PASSWORD="${GRAFANA_PASSWORD:-ChangeMe-SecLab-1}"   # as set in seclab.clab.yaml
+GRAFANA_PASSWORD="${GRAFANA_PASSWORD:-grippygrpgripplers}"   # as set in seclab.clab.yaml
 mkdir -p evidence
 CSV="evidence/tests-$PROFILE-$STAMP.csv"
 echo "id,type,description,outcome,expected,verdict" > "$CSV"

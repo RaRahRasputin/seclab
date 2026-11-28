@@ -1,0 +1,59 @@
+19:53:35 INFO Containerlab started version=0.83.0
+19:53:35 INFO Parsing & checking topology file=seclab.clab.yaml
+19:53:35 INFO Creating lab directory path=/home/raahatpathak/seclab/clab-seclab
+19:53:35 INFO Adding host entries path=/etc/hosts
+19:53:35 INFO Adding SSH config for nodes path=/etc/ssh/ssh_config.d/clab-seclab.conf
+19:53:35 INFO Apply summary
+╭────────────┬─────────╮
+│   Action   │ Details │
+├────────────┼─────────┤
+│ no changes │ -       │
+╰────────────┴─────────╯
+[1m╭[0m[1m──────────[0m[1m┬[0m[1m────────────────────────[0m[1m┬[0m[1m─────────[0m[1m┬[0m[1m────────────────[0m[1m╮[0m
+[1m│[0m[1m   Name   [0m[1m│[0m[1m       Kind/Image       [0m[1m│[0m[1m  State  [0m[1m│[0m[1m IPv4/6 Address [0m[1m│[0m
+[1m├[0m[1m──────────[0m[1m┼[0m[1m────────────────────────[0m[1m┼[0m[1m─────────[0m[1m┼[0m[1m────────────────[0m[1m┤[0m
+│ app      │ linux                  │ running │ N/A            │
+│          │ seclab/server:1        │         │ N/A            │
+├──────────┼────────────────────────┼─────────┼────────────────┤
+│ attacker │ linux                  │ running │ N/A            │
+│          │ seclab/attacker:1      │         │ N/A            │
+├──────────┼────────────────────────┼─────────┼────────────────┤
+│ bastion  │ linux                  │ running │ N/A            │
+│          │ seclab/server:1        │         │ N/A            │
+├──────────┼────────────────────────┼─────────┼────────────────┤
+│ core     │ linux                  │ running │ N/A            │
+│          │ seclab/router:1        │         │ N/A            │
+├──────────┼────────────────────────┼─────────┼────────────────┤
+│ db       │ linux                  │ running │ N/A            │
+│          │ seclab/server:1        │         │ N/A            │
+├──────────┼────────────────────────┼─────────┼────────────────┤
+│ edge     │ linux                  │ running │ N/A            │
+│          │ seclab/router:1        │         │ N/A            │
+├──────────┼────────────────────────┼─────────┼────────────────┤
+│ grafana  │ linux                  │ running │ N/A            │
+│          │ grafana/grafana:12.4.5 │         │ N/A            │
+├──────────┼────────────────────────┼─────────┼────────────────┤
+│ isp      │ linux                  │ running │ N/A            │
+│          │ seclab/base:1          │         │ N/A            │
+├──────────┼────────────────────────┼─────────┼────────────────┤
+│ mon      │ linux                  │ running │ 172.31.255.2   │
+│          │ seclab/server:1        │         │ N/A            │
+├──────────┼────────────────────────┼─────────┼────────────────┤
+│ remote   │ linux                  │ running │ N/A            │
+│          │ seclab/client:1        │         │ N/A            │
+├──────────┼────────────────────────┼─────────┼────────────────┤
+│ rogue    │ linux                  │ running │ N/A            │
+│          │ seclab/attacker:1      │         │ N/A            │
+├──────────┼────────────────────────┼─────────┼────────────────┤
+│ sw1      │ linux                  │ running │ N/A            │
+│          │ seclab/base:1          │         │ N/A            │
+├──────────┼────────────────────────┼─────────┼────────────────┤
+│ web      │ linux                  │ running │ N/A            │
+│          │ seclab/server:1        │         │ N/A            │
+├──────────┼────────────────────────┼─────────┼────────────────┤
+│ ws1      │ linux                  │ running │ N/A            │
+│          │ seclab/client:1        │         │ N/A            │
+├──────────┼────────────────────────┼─────────┼────────────────┤
+│ ws2      │ linux                  │ running │ N/A            │
+│          │ seclab/client:1        │         │ N/A            │
+╰──────────┴────────────────────────┴─────────┴────────────────╯
